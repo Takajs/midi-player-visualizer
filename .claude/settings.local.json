@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npx --yes create-vite@6 . --template react-ts)",
+      "Bash(npm install:*)",
+      "Bash(pkill:*)",
+      "Bash(node -e:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm ls:*)",
+      "Bash(curl:*)",
+      "Bash(npx vite build)"
+    ]
+  }
+}
